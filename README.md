@@ -26,8 +26,8 @@ Java와 Spring Boot를 기반으로 REST API 개발, 데이터베이스 연동,
 | 프로젝트 | 내용 |
 |:---|:---|
 | **[Posture Mate](https://github.com/AllisonIT/posture-correction-web)** | MediaPipe 기반 실시간 자세 인식 및 자세 교정 웹 서비스 |
-| **[PlanMate AI](https://github.com/AllisonIT/PlanMate-AI)** | FastAPI·SQLite 기반 일정 관리 및 규칙 기반 자동 스케줄링 웹 서비스 |
 | **[EEG Time-Frequency Analysis](https://github.com/AllisonIT/EEG-Time-Frequency-Analysis)** | STFT 기반 EEG 시간-주파수 변환 및 CNN 분류 연구 (졸업논문·제1저자) |
+| **[PlanMate AI](https://github.com/AllisonIT/PlanMate-AI)** | FastAPI·SQLite 기반 일정 관리 및 규칙 기반 자동 스케줄링 웹 서비스 |
 
 ---
 

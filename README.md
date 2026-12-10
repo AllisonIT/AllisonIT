@@ -16,6 +16,7 @@ REST API 개발, 데이터베이스 연동, JWT 기반 사용자 인증, 외부 
 | **[Memora(HIPPIE)](https://github.com/AllisonIT/Memora)** | 뇌 MRI 기반 알츠하이머 분류 모델 |
 | **[Masto-Net](https://github.com/AllisonIT/Masto-Net)** | DINOv2 기반 멀티모달 유방암 보조 진단 |
 | **Stock News Matching** | 뉴스·SNS 기반 종목 매칭 및 AI 요약 대시보드 |
+| **Oneslot** | 
 
 ## 📁 Personal Projects & Research
 | 프로젝트 | 내용 |

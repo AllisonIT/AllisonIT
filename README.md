@@ -1,13 +1,17 @@
 
-### Backend Developer | Medical AI
+### Backend Developer | Java & Spring Boot
 
-안녕하세요! 백엔드 개발과 의료 AI에 관심이 있는 개발자 임호현입니다.
+안녕하세요! 문제의 원인을 찾아 해결하는 과정에서 성취감을 느끼는 백엔드 개발자 임호현입니다.
 
 Java와 Spring Boot를 기반으로 REST API 개발, 데이터베이스 연동,
-사용자 인증 및 동시성 제어를 경험했습니다.
+JWT 기반 사용자 인증 및 동시성 제어를 경험했습니다.
 
-의료 AI와 금융 IT 프로젝트에서 얻은 문제 해결 경험을 바탕으로,
-**안정적이고 효율적인 백엔드 서비스 개발**을 지향합니다.
+의료 AI, 금융 IT, 공간 예약 플랫폼 등 다양한 프로젝트를 수행하며
+기능 구현에 그치지 않고, 개발 과정에서 발견한 문제의 원인을 분석하고
+직접 개선 방법을 찾아 적용하는 경험을 쌓았습니다.
+
+**새로운 기술을 배우는 데 적극적이며, 맡은 일에 책임감을 가지고
+더 나은 결과를 만들어가는 백엔드 개발자**를 지향합니다.
 
 ---
 
@@ -15,7 +19,7 @@ Java와 Spring Boot를 기반으로 REST API 개발, 데이터베이스 연동,
 
 | 프로젝트 | 내용 |
 |:---|:---|
-| **OneSlot** | Spring Boot 기반 공간 예약 및 일정 관리 플랫폼 |
+| **[OneSlot](https://github.com/AllisonIT/OneSlot)** | Spring Boot 기반 중복 예약 방지 및 동시성 제어 기능을 갖춘 공간 예약 관리 플랫폼 |
 | **[NewsTalk (뉴스톡)](https://github.com/AllisonIT/stock-news-matching)** | 뉴스·공시 기반 종목 매칭 및 AI 요약 금융 정보 대시보드 |
 | **[Masto-Net](https://github.com/AllisonIT/Masto-Net)** | DINOv2 기반 멀티모달 유방암 보조 진단 시스템 |
 | **[Memora (HIPPIE)](https://github.com/AllisonIT/Memora)** | 뇌 MRI 기반 해마 분석 및 알츠하이머 진단 보조 시스템 |
@@ -57,6 +61,7 @@ Java와 Spring Boot를 기반으로 REST API 개발, 데이터베이스 연동,
 ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-FF4438?style=for-the-badge&logo=redis&logoColor=white)
 
 ### 🌐 Frontend
 
@@ -88,11 +93,12 @@ Java와 Spring Boot를 기반으로 REST API 개발, 데이터베이스 연동,
 
 ## 💡 Backend Development Experience
 
-- **REST API** — Spring Boot 기반 금융 정보 조회 및 예약 관리 API 설계·구현
-- **Security** — Spring Security 및 JWT 기반 사용자 인증·인가
-- **Database** — JPA 기반 CRUD, 관계형 데이터베이스 설계 및 트랜잭션 처리
-- **Concurrency** — 비관적·낙관적 락 비교 및 중복 예약 방지
-- **Testing** — JUnit 기반 기능·통합·동시성 테스트 및 데이터 정합성 검증
-- **Integration & Collaboration** — 외부 API 연동, Docker 기반 개발 환경 및 Git 협업
+- **REST API** — Spring Boot 기반 금융 정보 조회, 공간 예약 및 사용자 관리 API 설계·구현
+- **Security** — Spring Security와 JWT를 활용한 사용자 인증·인가 및 접근 권한 검증
+- **Database** — Spring Data JPA 기반 CRUD, MariaDB 연동 및 예약 데이터 관리
+- **Concurrency** — 낙관적·비관적 락 비교, 중복 예약 방지 및 데이터 정합성 검증
+- **Testing** — JUnit 기반 동시성 테스트 및 API 통합 테스트 수행
+- **External API** — 금융 데이터 API 연동 및 외부 데이터 처리
+- **Integration & Collaboration** — React·Spring Boot 연동, Git 브랜치 및 Pull Request 기반 협업
 
 ---
